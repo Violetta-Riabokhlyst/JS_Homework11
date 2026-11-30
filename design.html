@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create Advertisement</title>
+</head>
+<body>
+
+    <h1>Create Advertisement</h1>
+
+    <form id="adForm">
+
+        <label>Title:</label>
+        <input type="text" id="title" name="title">
+        <br><br>
+
+        <label>Description:</label>
+        <textarea name="description"></textarea>
+        <br><br>
+
+        <label>Category:</label>
+        <select name="category">
+            <option value="Electronics">Electronics</option>
+            <option value="Clothes">Clothes</option>
+            <option value="Books">Books</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+
+        <label>Publication type:</label>
+        <br>
+        <input type="radio" name="type" value="Regular" checked>
+        Regular
+        <br>
+        <input type="radio" name="type" value="Urgent">
+        Urgent
+        <br><br>
+
+        <label>Image:</label>
+        <input type="file" id="imageInput" name="image" accept="image/*">
+        <br><br>
+
+        <img id="previewImage" src="" alt="Image preview"
+             style="max-width: 200px; display: none;">
+        <br><br>
+
+        <input type="checkbox" id="agreement" name="agreement">
+        <label for="agreement">I agree with the rules</label>
+        <br><br>
+
+        <button type="submit" id="submitButton" disabled>
+            Submit
+        </button>
+
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
